@@ -21,6 +21,15 @@
 
 ---
 
+### 🎯 Odaklandığım Alanlar
+
+- 🏗️ **Ölçeklenebilir Backend Mimarileri:** Clean / Onion Architecture, N-Tier Architecture, CQRS & MediatR
+- ⚡ **Asenkron ve Gerçek Zamanlı Sistemler:** RabbitMQ, SignalR, Background Services
+- 🌐 **Modern Full-Stack Geliştirme:** ASP.NET Core Web API & Angular / TypeScript entegrasyonu
+- 🐳 **Konteynerizasyon & Temiz Kod:** Docker, SOLID prensipleri ve sürdürülebilir yazılım geliştirme
+
+---
+
 ### 🛠️ Teknolojiler ve Araçlar (Tech Stack)
 
 - **Backend:** C#, .NET Core / .NET 8, ASP.NET Core Web API & MVC, Entity Framework Core, SignalR
