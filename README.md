@@ -32,7 +32,7 @@
 
 ### 🛠️ Teknolojiler ve Araçlar (Tech Stack)
 
-- **Backend:** C#, .NET Core / .NET 8, ASP.NET Core Web API & MVC, Entity Framework Core, SignalR
+- **Backend:** C#, .NET Core / .NET 8+, ASP.NET Core Web API & MVC, Entity Framework Core, SignalR
 - **Mimari & Yaklaşımlar:** Onion / N-Tier Architecture, CQRS & MediatR, SOLID Principles, Repository & Unit of Work Design Patterns
 - **Mesajlaşma & DevOps:** RabbitMQ, Docker, Git
 - **Frontend:** Angular, TypeScript, JavaScript, HTML5, CSS3, Bootstrap
@@ -59,7 +59,8 @@
 | Proje | Açıklama | Teknolojiler |
 | :--- | :--- | :--- |
 | **[ETicaret.BackEnd](https://github.com/ahmetmanco/ETicaret.BackEnd)** & **[ETicaret.FrontEnd](https://github.com/ahmetmanco/ETicaret.FrontEnd)** | CQRS, RabbitMQ, SignalR, JWT ve Docker mimarisiyle uçtan uca geliştirilmiş E-Ticaret Web API ve Angular İstemci projesi. | `.NET Core` `CQRS` `RabbitMQ` `SignalR` `Angular` `TypeScript` `Docker` |
-| **[TurkiyeCitiesPackage](https://github.com/ahmetmanco/TurkiyeCitiesPackage)** | Türkiye'deki il ve ilçeleri içeren pratik C# / .NET kütüphanesi (NuGet Paketi). | `C#` `.NET` `NuGet` |
+| **[TurkiyeCitiesPackage](https://github.com/ahmetmanco/TurkiyeCitiesPackage)** | Türkiye'deki 81 il, 976 ilçe ve 31.000+ mahalle/köy bilgisini içeren .NET NuGet paketi. | `C#` `.NET 10` `NuGet` |
+| **[TurkiyeCitiesPackage.Geolocation](https://github.com/ahmetmanco/TurkiyeCitiesPackage.Geolocation)** | `TurkiyeCitiesPackage` ile çalışan çevrimdışı Türkiye il/ilçe konum doğrulama ve ASP.NET Core sürekli doğrulama kütüphanesi. | `C#` `ASP.NET Core` `Geolocation` `NuGet` |
 | **[Traversal_Project](https://github.com/ahmetmanco/Traversal_Project)** | .NET 8, CQRS, MediatR, SignalR ve Identity kullanılarak geliştirilmiş çok katmanlı Tur & Rezervasyon Yönetim Sistemi. | `.NET 8` `ASP.NET Core MVC` `CQRS` `N-Tier` `Identity` |
 | **[RabbitMQ_excelCreate](https://github.com/ahmetmanco/RabbitMQ_excelCreate)** | RabbitMQ ve Background Worker kullanarak veritabanı tablolarını asenkron olarak Excel raporuna dönüştüren uygulama. | `.NET Core` `RabbitMQ` `BackgroundService` `EF Core` |
 | **[Human_Resource_Project](https://github.com/ahmetmanco/Human_Resource_Project)** | Site Yöneticisi, Şirket Yöneticisi ve Personel panellerine sahip kurumsal İnsan Kaynakları Yönetim Sistemi. | `ASP.NET Core MVC` `EF Core` `N-Tier` `Identity` |
