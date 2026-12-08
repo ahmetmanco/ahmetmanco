@@ -76,3 +76,9 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ahmetmanco&color=blue&style=flat-square" alt="Profile Views" />
 </p>
+
+---
+
+<p align="center">
+  💬 Projelerim veya iş birliği fırsatları için LinkedIn veya e-posta üzerinden dilediğiniz zaman ulaşabilirsiniz.
+</p>
